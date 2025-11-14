@@ -73,6 +73,7 @@ app()->bind(Animal::class, Dog::class);
 **app(): is a helper function that give access to Laravel’s Service Container.**
 
 ## Laravel 12 Lifecycle:
+```php
 User 
   ↓
 HTTP Request
@@ -100,4 +101,5 @@ Response sent back through Kernel
 Back to public/index.php (final response)
   ↓
 Browser receives and displays output
+```
 
